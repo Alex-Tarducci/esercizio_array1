@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.Drawing.Drawing2D;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -15,6 +16,20 @@ namespace esercizio_array1
         public Form1()
         {
             InitializeComponent();
+        }
+
+        private void listBox1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            string[] nomi =
+            {
+                "Rossi Mario",
+                "Bianchi Luigi",
+                "Belli Giulia",
+                "Dotti Fabio",
+                "Merli Gianna",
+                "Zeri Giulio",
+                "Botti Maria"
+            };
         }
     }
 }
